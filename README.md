@@ -39,6 +39,20 @@ I'm a 3rd-year Computer Science and Engineering student at **Noakhali Science an
 
 Active on **Codeforces**, **CodeChef** and **LeetCode**, solving problems in **C**, **C++** and **Python**. Strong foundation in Data Structures, Algorithms and problem solving.
 
+<div align="center">
+
+<a href="https://codeforces.com/profile/YOUR_CODEFORCES_USERNAME"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+<a href="https://www.codechef.com/users/YOUR_CODECHEF_USERNAME"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+
+| Platform   | Handle                     | Rating / Solved        |
+| ---------- | -------------------------- | ---------------------- |
+| Codeforces | YOUR_CODEFORCES_USERNAME   | YOUR_RATING            |
+| CodeChef   | YOUR_CODECHEF_USERNAME     | YOUR_RATING            |
+| LeetCode   | YOUR_LEETCODE_USERNAME     | YOUR_SOLVED_COUNT      |
+
+</div>
+
 ---
 
 ## 🎓 Education & Training
@@ -66,6 +80,24 @@ A full-stack platform that centralizes field service operations.
 - RESTful API with a PostgreSQL database
 
 **Stack:** `Next.js` `React.js` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Prisma ORM`
+
+🔗 [GitHub Repository](YOUR_FSM_REPO_URL) | 🌐 [Live Demo](YOUR_FSM_LIVE_DEMO_URL)
+
+### YOUR_PROJECT_2_NAME
+
+YOUR_PROJECT_2_SHORT_DESCRIPTION
+
+**Stack:** `YOUR_TECH_1` `YOUR_TECH_2` `YOUR_TECH_3`
+
+🔗 [GitHub Repository](YOUR_PROJECT_2_REPO_URL) | 🌐 [Live Demo](YOUR_PROJECT_2_LIVE_DEMO_URL)
+
+### YOUR_PROJECT_3_NAME
+
+YOUR_PROJECT_3_SHORT_DESCRIPTION
+
+**Stack:** `YOUR_TECH_1` `YOUR_TECH_2` `YOUR_TECH_3`
+
+🔗 [GitHub Repository](YOUR_PROJECT_3_REPO_URL) | 🌐 [Live Demo](YOUR_PROJECT_3_LIVE_DEMO_URL)
 
 🔗 [See all my repositories](https://github.com/Muntacir-Tamim?tab=repositories)
 
@@ -100,11 +132,9 @@ A full-stack platform that centralizes field service operations.
 <div align="center">
 
 <a href="https://github.com/Muntacir-Tamim"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<!-- Add your links below and remove the comment markers
 <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
--->
 
 📩 **Open to internships and collaboration opportunities.**
 
