@@ -14,68 +14,41 @@ I enjoy learning new technologies, solving problems, and developing real-world s
 - 🤖 Exploring LLM and RAG-based AI applications
 - 🎯 Interested in scalable API development and software architecture
 
-- 
-## 🛠️ Tech Stack & Tools
 
-### Languages
+
+
+## 💻 Tech Stack & Technologies
+
+### 🚀 Programming Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+### ⚙️ Backend Development
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
 
-### Database & ORM
+### 🎨 Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### 🗄️ Database & ORM
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-### Tools
+### 🐳 DevOps & Development Tools
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### Currently Exploring
-- LLM
-- Retrieval-Augmented Generation (RAG)
-- AI Chatbot Development
+### 🧠 Computer Science
+- Data Structures
+- Algorithms
+- Problem Solving
 
-
-### 🛠️ Tech Stack
-
-**Languages**
-- JavaScript
-- TypeScript
-
-**Backend Development**
-- Node.js
-- Express.js
-- REST API
-
-**Database & ORM**
-- PostgreSQL
-- Prisma ORM
-
-**Tools**
-- Git
-- GitHub
-- VS Code
-- Postman
-
-### 📌 Areas of Interest
-
-- Backend Architecture
-- RESTful API Development
-- Authentication & Authorization
-- Database Design
-- AI & RAG Applications
-
-### 🤝 Connect With Me
-
-- GitHub: https://github.com/Muntacir-Tamim
-- LinkedIn: [Add your LinkedIn URL]
-- Portfolio: [Add your Portfolio URL]
-
----
-
-⭐ Thanks for visiting my profile!
