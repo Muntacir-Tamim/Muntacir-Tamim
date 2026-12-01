@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Muhammad Muntacir Matin Dewan
 
-### Full-Stack Developer | Competitive Programmer | CSE @ NSTU
+### Full-Stack Developer | Competitive Programmer | CSTE @ NSTU
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3178C6&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Competitive+Programmer;Always+Learning+New+Technologies" alt="Typing SVG" />
 
