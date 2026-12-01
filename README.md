@@ -1,99 +1,214 @@
-# Hi, I'm Muhammad Muntacir Matin Dewan 👋
+\<!--
+&#x20; GitHub Profile README
+&#x20; Username: Muntacir-Tamim
+&#x20; Replace LinkedIn, Portfolio and Email placeholders with your actual links.
+\-->
 
-### Backend Developer | TypeScript | Node.js | Express.js
+\<div align="center">
 
-I am a Backend Developer passionate about building scalable, secure, and maintainable backend applications. I enjoy solving problems, exploring modern technologies, and developing real-world software solutions.
+# 👋 Hi, I'm Muhammad Muntacir Matin Dewan
+
+### Full-Stack Developer | React.js | Next.js | Node.js | TypeScript
+
+\<p>
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3178C6&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Building+Modern+Web+Applications;Backend+%26+Frontend+Development;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=3178C6\&center=true\&vCenter=true\&width=600\&lines=Full-Stack+Web+Developer;Building+Modern+Web+Applications;Backend+%26+Frontend+Development;Always+Learning+New+Technologies)" alt="Typing SVG" />
+\</p>
+
+\<p>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Muntacir-Tamim&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Muntacir-Tamim\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
+&#x20; \<img src="[https://img.shields.io/github/followers/Muntacir-Tamim?label=Followers&style=social](https://img.shields.io/github/followers/Muntacir-Tamim?label=Followers\&style=social)" alt="GitHub Followers" />
+\</p>
+
+**Passionate about building scalable, secure, and user-friendly applications.**
+
+\</div>
 
 ---
 
 ## 🚀 About Me
 
-- 💻 Focused on Backend Development
-- 🌱 Continuously improving my skills in Backend Engineering
-- ⚙️ Working with TypeScript, Node.js, Express.js, and Prisma ORM
-- 🗄️ Interested in Database Design and API Architecture
-- 🤖 Exploring LLM and Retrieval-Augmented Generation (RAG)
-- 🎯 Interested in building scalable and AI-powered applications
+I'm a Computer Science and Engineering student at **Noakhali Science and Technology University (NSTU)** and an aspiring Full-Stack Developer passionate about building modern web applications.
+
+I enjoy working on both frontend and backend development, designing RESTful APIs, managing databases, and turning ideas into real-world software solutions.
+
+- 🎓 Studying Computer Science & Engineering at NSTU.
+- 💻 Focused on Full-Stack Web Development.
+- ⚛️ Building modern interfaces with React.js and Next.js.
+- ⚙️ Developing backend applications with Node.js, Express.js, and TypeScript.
+- 🗄️ Working with PostgreSQL, MongoDB, Prisma ORM, and Redis.
+- 🧠 Interested in Data Structures, Algorithms, and Problem Solving.
+- 🐳 Exploring Docker, DevOps, and System Design.
+- 🤖 Exploring LLM, RAG, and AI-powered applications.
+- 🌱 Always learning and improving my software engineering skills.
 
 ---
 
-## 💻 Tech Stack & Technologies
+## 🎓 Education & Training
+
+**Bachelor of Science in Computer Science and Engineering**
+
+- University: Noakhali Science and Technology University (NSTU)
+- Department: Computer Science and Engineering
+- Session: 2022–2023
+- Expected Graduation: 2027
+
+**Programming & Software Development Training**
+
+| Institute        | Program               |
+| ---------------- | --------------------- |
+| Programming Hero | Level 1 – Batch 12    |
+| Programming Hero | Level 2 – Batch 7     |
+| Phitron          | Batch 3 – C, C++, DSA |
+
+---
+
+## 💻 Technical Skills
 
 ### 🚀 Programming Languages
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### ⚙️ Backend Development
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,c,cpp,python](https://skillicons.dev/icons?i=js,ts,c,cpp,python)" />
+\</p>
 
 ### 🎨 Frontend Development
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" />
+\</p>
+
+### ⚙️ Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+\</p>
 
 ### 🗄️ Database & ORM
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma](https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma)" />
+\</p>
 
 ### 🐳 DevOps & Development Tools
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,vscode,postman,vercel](https://skillicons.dev/icons?i=docker,git,github,vscode,postman,vercel)" />
+\</p>
 
 ---
 
-## 🧠 Computer Science
+## 🛠️ Featured Project
 
-- Data Structures
-- Algorithms
+### Field Service Management System (FSM)
+
+A Full-Stack web application designed to simplify and manage field service operations through a centralized platform.
+
+**Key Features:**
+
+- Customer service request management.
+- Admin dashboard and technician management.
+- Technician assignment and task tracking.
+- Role-Based Authentication and Authorization.
+- RESTful API integration.
+- Database management and data handling.
+- Responsive and user-friendly interface.
+
+**Technology Stack:**
+
+`Next.js` `React.js` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Prisma ORM`
+
+🔗 **Explore my projects:** [GitHub Repositories](https://github.com/Muntacir-Tamim?tab=repositories)
+
+---
+
+## 🧠 Computer Science Fundamentals
+
+- Data Structures & Algorithms
+- Object-Oriented Programming (OOP)
 - Problem Solving
-- Object-Oriented Programming
+- Database Management Systems
+- Software Engineering Fundamentals
+- API Design & Development
 
 ---
 
 ## 🎯 Areas of Interest
 
-- Backend Architecture
+- Full-Stack Application Development
+- Backend Architecture & System Design
 - RESTful API Development
 - Authentication & Authorization
 - Database Design & Optimization
-- Scalable Application Development
+- Scalable Web Applications
+- Cloud Deployment & DevOps
 - Large Language Models (LLM)
 - Retrieval-Augmented Generation (RAG)
-- AI Chatbot Development
 
 ---
 
 ## 🌱 Currently Exploring
 
-- Advanced Backend Engineering
+- Advanced Full-Stack Development
 - Docker & Containerization
 - Redis & Caching
+- System Design
+- Cloud Infrastructure
 - LLM Integration
-- RAG-based AI Applications
-- AI-powered Backend Systems
+- RAG-Based AI Applications
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Muntacir-Tamim&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Muntacir-Tamim\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Muntacir-Tamim&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Muntacir-Tamim\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" />
+
+\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Muntacir-Tamim&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Muntacir-Tamim\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+
+\</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=Muntacir-Tamim&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1](https://github-profile-trophy.vercel.app/?username=Muntacir-Tamim\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&row=1)" alt="GitHub Trophies" />
+
+\</div>
+
+---
+
+## 📈 Contribution Graph
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Muntacir-Tamim&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Muntacir-Tamim\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Graph" />
+
+\</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-- **GitHub:** [Muntacir-Tamim](https://github.com/Muntacir-Tamim)
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Portfolio:** [Add your Portfolio URL]
+\<div align="center">
+
+\<a href="[https://github.com/Muntacir-Tamim](https://github.com/Muntacir-Tamim)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="YOUR_LINKEDIN_URL">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="YOUR_PORTFOLIO_URL">   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a>
+
+\</div>
 
 ---
 
-⭐ Thanks for visiting my profile!
+\<div align="center">
 
+### 💡 "Code. Learn. Build. Repeat."
+
+**Thanks for visiting my GitHub profile!** ❤️
+
+⭐ Feel free to explore my repositories and connect with me.
+
+\</div>
